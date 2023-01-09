@@ -1,4 +1,4 @@
-# React Use Effect key points : 
+1. # React Use Effect key points : 
 
 Use : The Effect Hook lets you perform side effects in function components:
 
@@ -6,6 +6,7 @@ useEffect( ()=>{
 },[])
 
 1.Run side effects , when the component is first rendered.
+
 2.Then , accompany side effects with every rerender or when a state variable changes
 
 3.Dependency List passed as the second parameter:
