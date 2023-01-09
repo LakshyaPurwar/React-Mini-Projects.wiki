@@ -1,6 +1,6 @@
-1. # React Use Effect key points : 
+# React Use Effect key points : 
 
-Use : The Effect Hook lets you perform side effects in function components:
+### Use : The Effect Hook lets you perform side effects in function components:
 
 useEffect( ()=>{
 },[])
